@@ -1,0 +1,161 @@
+========================================
+V2 World Model Pipeline
+========================================
+
+>>> Step 00: Environment Setup
+=== SETUP CHECK ===
+Timestamp: 2026-04-28 14:28:44.588840
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G   94G  257G  27% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  val_seqs_s2.pt: 320.4 MB
+  train_seqs_s1.pt: 632.8 MB
+  train_seqs_s2.pt: 849.7 MB
+  val_seqs_s1.pt: 187.2 MB
+
+=== SETUP COMPLETE ===
+Results saved to results/00_setup.txt
+
+>>> Step 01: Load Data
+=== DATA LOADING ===
+Timestamp: 2026-04-28 14:28:46.598289
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+Phase 1 batch: states=torch.Size([8, 8, 14]), actions=torch.Size([8, 7, 8]), images=torch.Size([8, 8, 3, 64, 64])
+Phase 2/3 batch: states=torch.Size([4, 8, 14]), actions=torch.Size([4, 7, 8]), images=torch.Size([4, 8, 3, 64, 64])
+--- Normalization check ---
+State: mean=0.291, std=0.605
+Action: mean=0.227, std=0.313
+Image: mean=0.441, std=0.239
+
+=== DATA LOADING COMPLETE ===
+Results saved to results/01_data.txt
+Loaded: 4328 train, 5781 phase2/3 sequences
+WARNING: No GPU available. Training will be slow on CPU.
+
+>>> Step 02: Phase 1 (State GRU)
+=== PHASE 1: STATE GRU ===
+Timestamp: 2026-04-28 14:28:58.606953
+Device: cpu
+
+Loading data...
+Train: 4328, Val: 1253
+Epochs: 30, LR: 0.001
+
+Training...
+Ep  1: train=0.00631, val=0.00029 [BEST]
+Ep  2: train=0.00011, val=0.00013 [BEST]
+Ep  3: train=0.00009, val=0.00012 [BEST]
+Ep  4: train=0.00008, val=0.00008 [BEST]
+Ep  5: train=0.00007, val=0.00007 [BEST]
+Ep  6: train=0.00007, val=0.00009
+Ep  7: train=0.00008, val=0.00011
+Ep  8: train=0.00007, val=0.00008
+Ep  9: train=0.00008, val=0.00008
+Ep 10: train=0.00008, val=0.00010
+Ep 11: train=0.00006, val=0.00007
+Ep 12: train=0.00003, val=0.00005 [BEST]
+Ep 13: train=0.00003, val=0.00005 [BEST]
+Ep 14: train=0.00003, val=0.00007
+Ep 15: train=0.00004, val=0.00007
+Ep 16: train=0.00004, val=0.00005
+Ep 17: train=0.00004, val=0.00005 [BEST]
+Ep 18: train=0.00003, val=0.00005
+Ep 19: train=0.00003, val=0.00005
+Ep 20: train=0.00003, val=0.00004 [BEST]
+Ep 21: train=0.00003, val=0.00005
+Ep 22: train=0.00003, val=0.00004
+Ep 23: train=0.00003, val=0.00005
+Ep 24: train=0.00003, val=0.00003 [BEST]
+Ep 25: train=0.00003, val=0.00004
+Ep 26: train=0.00003, val=0.00005
+Ep 27: train=0.00003, val=0.00005
+Ep 28: train=0.00003, val=0.00004
+Ep 29: train=0.00003, val=0.00007
+Ep 30: train=0.00003, val=0.00005
+
+Final evaluation...
+Per-dim RMSE:
+  j0   : 0.00828
+  j1   : 0.00806
+  j2   : 0.00806
+  j3   : 0.00915
+  j4   : 0.00770
+  j5   : 0.00574
+  ee0  : 0.00451
+  ee1  : 0.00380
+  ee2  : 0.00329
+  ee3  : 0.00296
+  ee4  : 0.00322
+  ee5  : 0.00229
+  ee6  : 0.00420
+  grip : 0.00189
+EE position error: 0.61 cm
+
+=== PHASE 1 COMPLETE ===
+Best val MSE: 0.00003
+Checkpoint: /teamspace/studios/this_studio/robot_world_model/pipeline/configs/checkpoints/phase1_gru.pt
+Results saved to results/02_phase1.txt
+
+>>> Step 03: Phase 2 (VAE)
+=== PHASE 2: VAE ===
+Timestamp: 2026-04-28 14:30:37.132226
+Device: cpu
+
+Loading data...
+Train: 5781
+Epochs: 8, LR: 0.001
+
+Training VAE...
+Traceback (most recent call last):
+  File "/teamspace/studios/this_studio/robot_world_model/pipeline/scripts/03_phase2.py", line 104, in <module>
+    mu, lv, z = encoder(flat)
+                ^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/teamspace/studios/this_studio/robot_world_model/pipeline/scripts/03_phase2.py", line 54, in forward
+    h = self.fc(self.conv(x).flatten(1))
+                ^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/container.py", line 244, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zeus/miniconda3/envs/cloudspace/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 543, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: Given groups=1, weight of size [32, 3, 4, 4], expected input[32, 64, 64, 3] to have 3 channels, but got 64 channels instead
+ERROR in step 03

@@ -1,0 +1,8 @@
+{
+  "phase1_val_mse": 5e-05,
+  "phase3_val_mse": 0.0005182899767532945,
+  "phase3_rmse": 0.022765982896089554,
+  "ee_error_cm": 3.070809505879879,
+  "normalization": "identity (data pre-normalized)",
+  "epochs_trained": "partial (timeout)"
+}

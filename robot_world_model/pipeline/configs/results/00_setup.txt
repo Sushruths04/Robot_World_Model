@@ -1,0 +1,115 @@
+=== SETUP CHECK ===
+Timestamp: 2026-04-27 13:16:46.712913
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G  100G  250G  29% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  val_seqs_s1.pt: 187.2 MB
+  val_seqs_s2.pt: 320.4 MB
+  train_seqs_s2.pt: 849.7 MB
+  train_seqs_s1.pt: 632.8 MB
+
+=== SETUP COMPLETE ===
+=== SETUP CHECK ===
+Timestamp: 2026-04-27 13:19:33.195800
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G  100G  250G  29% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  val_seqs_s1.pt: 187.2 MB
+  val_seqs_s2.pt: 320.4 MB
+  train_seqs_s2.pt: 849.7 MB
+  train_seqs_s1.pt: 632.8 MB
+
+=== SETUP COMPLETE ===
+=== SETUP CHECK ===
+Timestamp: 2026-04-27 13:55:17.923376
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G  100G  250G  29% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  val_seqs_s1.pt: 187.2 MB
+  val_seqs_s2.pt: 320.4 MB
+  train_seqs_s2.pt: 849.7 MB
+  train_seqs_s1.pt: 632.8 MB
+
+=== SETUP COMPLETE ===
+=== SETUP CHECK ===
+Timestamp: 2026-04-28 11:14:25.830197
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G  100G  250G  29% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  train_seqs_s1.pt: 632.8 MB
+  train_seqs_s2.pt: 849.7 MB
+  val_seqs_s1.pt: 187.2 MB
+  val_seqs_s2.pt: 320.4 MB
+
+=== SETUP COMPLETE ===
+=== SETUP CHECK ===
+Timestamp: 2026-04-28 14:28:44.588840
+
+--- GPU ---
+CUDA available: False
+No GPU - will use CPU (slower)
+
+--- Storage ---
+Filesystem      Size  Used Avail Use% Mounted on
+lightning       369G   94G  257G  27% /teamspace/studios/this_studio
+
+
+--- PyTorch ---
+Version: 2.8.0+cu128
+
+--- Data ---
+Found 4 preprocessed files:
+  val_seqs_s2.pt: 320.4 MB
+  train_seqs_s1.pt: 632.8 MB
+  train_seqs_s2.pt: 849.7 MB
+  val_seqs_s1.pt: 187.2 MB
+
+=== SETUP COMPLETE ===

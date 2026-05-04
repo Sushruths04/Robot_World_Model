@@ -1,0 +1,7 @@
+{
+  "phase": 1,
+  "best_val_mse": 3.3178870039099454e-05,
+  "ee_error_cm": 0.6071177776902914,
+  "epochs": 30,
+  "device": "cpu"
+}

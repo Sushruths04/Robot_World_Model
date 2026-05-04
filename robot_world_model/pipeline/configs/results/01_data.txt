@@ -1,0 +1,72 @@
+=== DATA LOADING ===
+Timestamp: 2026-04-27 13:16:49.450830
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+=== DATA LOADING ===
+Timestamp: 2026-04-27 13:19:36.119778
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+Phase 1 batch: states=torch.Size([8, 8, 14]), actions=torch.Size([8, 7, 8]), images=torch.Size([8, 8, 3, 64, 64])
+Phase 2/3 batch: states=torch.Size([4, 8, 14]), actions=torch.Size([4, 7, 8]), images=torch.Size([4, 8, 3, 64, 64])
+--- Normalization check ---
+State: mean=0.291, std=0.605
+Action: mean=0.227, std=0.313
+Image: mean=0.441, std=0.239
+
+=== DATA LOADING COMPLETE ===
+=== DATA LOADING ===
+Timestamp: 2026-04-27 13:55:19.947921
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+Phase 1 batch: states=torch.Size([8, 8, 14]), actions=torch.Size([8, 7, 8]), images=torch.Size([8, 8, 3, 64, 64])
+Phase 2/3 batch: states=torch.Size([4, 8, 14]), actions=torch.Size([4, 7, 8]), images=torch.Size([4, 8, 3, 64, 64])
+--- Normalization check ---
+State: mean=0.291, std=0.605
+Action: mean=0.227, std=0.313
+Image: mean=0.441, std=0.239
+
+=== DATA LOADING COMPLETE ===
+=== DATA LOADING ===
+Timestamp: 2026-04-28 11:14:32.802970
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+Phase 1 batch: states=torch.Size([8, 8, 14]), actions=torch.Size([8, 7, 8]), images=torch.Size([8, 8, 3, 64, 64])
+Phase 2/3 batch: states=torch.Size([4, 8, 14]), actions=torch.Size([4, 7, 8]), images=torch.Size([4, 8, 3, 64, 64])
+--- Normalization check ---
+State: mean=0.291, std=0.605
+Action: mean=0.227, std=0.313
+Image: mean=0.441, std=0.239
+
+=== DATA LOADING COMPLETE ===
+=== DATA LOADING ===
+Timestamp: 2026-04-28 14:28:46.598289
+
+--- Loading Phase 1 data ---
+Phase 1: 4328 train, 1253 val
+--- Loading Phase 2/3 data ---
+Phase 2/3: 5781 train, 2177 val
+--- Creating dataloaders ---
+Phase 1 batch: states=torch.Size([8, 8, 14]), actions=torch.Size([8, 7, 8]), images=torch.Size([8, 8, 3, 64, 64])
+Phase 2/3 batch: states=torch.Size([4, 8, 14]), actions=torch.Size([4, 7, 8]), images=torch.Size([4, 8, 3, 64, 64])
+--- Normalization check ---
+State: mean=0.291, std=0.605
+Action: mean=0.227, std=0.313
+Image: mean=0.441, std=0.239
+
+=== DATA LOADING COMPLETE ===
