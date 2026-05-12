@@ -1,3 +1,3 @@
 raw_data/
 robot_world_model/preprocessed/*.pt
-*.pt
+*.ptrobot_world_model/spirit_base/model.safetensors
