@@ -2,3 +2,5 @@ raw_data/
 robot_world_model/preprocessed/*.pt
 *.ptrobot_world_model/spirit_base/model.safetensors
 robot_world_model/spirit_base/model.safetensors
+.opencode/
+robot_world_model/preprocessed/
