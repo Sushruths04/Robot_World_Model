@@ -1,0 +1,11 @@
+Downloading: place_objects_into_desk_drawer (max 80 episodes)
+Fetching 0 files: 0it [00:00, ?it/s]Fetching 0 files: 0it [00:00, ?it/s]
+No files downloaded, trying tar.split method
+Downloading tar splits for: place_objects_into_desk_drawer
+  Downloaded: place_objects_into_desk_drawer.tar.part-0000
+  Downloaded: place_objects_into_desk_drawer.tar.part-0001
+Merging 2 tar parts...
+  Merged part 1/2
+  Merged part 2/2
+Extracting tar...
+Downloaded: 11.59 GB

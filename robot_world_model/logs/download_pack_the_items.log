@@ -1,0 +1,17 @@
+Downloading: pack_the_items (max 80 episodes)
+Fetching 0 files: 0it [00:00, ?it/s]Fetching 0 files: 0it [00:00, ?it/s]
+No files downloaded, trying tar.split method
+Downloading tar splits for: pack_the_items
+  Downloaded: pack_the_items.tar.part-0000
+  Downloaded: pack_the_items.tar.part-0001
+  Downloaded: pack_the_items.tar.part-0002
+  Downloaded: pack_the_items.tar.part-0003
+  Downloaded: pack_the_items.tar.part-0004
+Merging 5 tar parts...
+  Merged part 1/5
+  Merged part 2/5
+  Merged part 3/5
+  Merged part 4/5
+  Merged part 5/5
+Extracting tar...
+Downloaded: 48.86 GB
