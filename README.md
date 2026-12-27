@@ -1,35 +1,30 @@
-<p align="center"><img src="docs/banner.svg" alt="Robot World Model" width="100%"></p>
+<img src="docs/media/header.webp" width="100%" alt="Robot World Model. Can a robot predict what happens next?">
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"></p>
+**Before you reach for a cup, you already know roughly what will happen.** This project tries to give a robot that same guess: from what it sees and does now, predict the next moment.
 
-## At a glance
+## How it works
 
-```mermaid
-flowchart LR
-n0["Robot video and actions"] --> n1["Encode frames"]
-n1["Encode frames"] --> n2["World model predicts next steps"]
-n2["World model predicts next steps"] --> n3["Predicted rollout"]
-classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-class n0,n1,n2,n3 s
-```
+<img src="docs/media/how-it-works.webp" width="100%" alt="1. Collect: Recordings of real robot tasks from Table30v2. 2. Learn motion: A model predicts the next robot state. 3. Learn images: A second model compresses camera pictures. 4. Predict: Together they guess what comes next.">
 
-**A world model for robot manipulation, trained on RoboChallenge Table30v2 tasks.**
+## Where it stands
 
-## Contents
-
-| Path | What |
+| Part | Status |
 |---|---|
-| `robot_world_model/pipeline/` | training pipeline |
-| `robot_world_model/checkpoints_v2/` | trained checkpoints |
-| `robot_world_model/configs/` | task list, normalisation and results |
+| Predicting motion | Trained |
+| Compressing camera images | Trained |
+| Both together | Partly trained. The run stopped at a time limit. Predicted gripper position is about 3 cm off on validation data. |
+| Adapters for single tasks | 7 of 30 trained, such as hanging a cup and packing items |
 
-## Run
+Numbers: [training results](robot_world_model/configs/training_results.json) · [status report](COMPLETE_PIPELINE_STATUS.md)
+
+## Run it
 
 ```bash
-cd robot_world_model/pipeline
+git clone https://github.com/Sushruths04/Robot_World_Model.git
+cd Robot_World_Model/robot_world_model/pipeline
 bash run.sh
 ```
 
----
+Data: RoboChallenge Table30v2, downloaded by the scripts. Expect 1 to 3 GB per task.
 
-The earlier, longer notes are kept in [docs/README_original.md](docs/README_original.md).
+<sub><a href="docs/README_previous.md">Earlier version of this page</a></sub>
