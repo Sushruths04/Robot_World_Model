@@ -1,10 +1,10 @@
-<img src="docs/media/header.webp" width="100%" alt="Robot World Model. Can a robot predict what happens next?">
+<img src="docs/media/header.webp" width="100%" alt="Robot World Model. Predicts a robot’s next movement from what it sees and does.">
 
-**Before you reach for a cup, you already know roughly what will happen.** This project tries to give a robot that same guess: from what it sees and does now, predict the next moment.
+This project trains a model to predict what a robot will do and see next, based on its current state and action.
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Collect: Recordings of real robot tasks from Table30v2. 2. Learn motion: A model predicts the next robot state. 3. Learn images: A second model compresses camera pictures. 4. Predict: Together they guess what comes next.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Collect: Recordings of real robot tasks from Table30v2. Learn motion: A model predicts the next robot state. Learn images: A second model compresses camera pictures. Predict: Together they guess what comes next.">
 
 ## Where it stands
 
